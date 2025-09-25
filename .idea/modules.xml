@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/poo/arreglos/Arreglos/Arreglos.iml" filepath="$PROJECT_DIR$/poo/arreglos/Arreglos/Arreglos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PracticaEnClase/Estudiante/Curso/Curso.iml" filepath="$PROJECT_DIR$/PracticaEnClase/Estudiante/Curso/Curso.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/EjemplosClase/EjemplosClase.iml" filepath="$PROJECT_DIR$/poo/EjemplosClase/EjemplosClase.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PracticaEnClase/Estudiante/Estudiante.iml" filepath="$PROJECT_DIR$/PracticaEnClase/Estudiante/Estudiante.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GestionVehiculos-main/GestionVehiculos-main.iml" filepath="$PROJECT_DIR$/GestionVehiculos-main/GestionVehiculos-main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/Herencia/Herencia.iml" filepath="$PROJECT_DIR$/poo/Herencia/Herencia.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/POOI.iml" filepath="$PROJECT_DIR$/.idea/POOI.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PracticaEnClase/Estudiante/Curso/Palabras/Palabras.iml" filepath="$PROJECT_DIR$/PracticaEnClase/Estudiante/Curso/Palabras/Palabras.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PracticaEnClase/Estudiante/Curso/Palabras/TicTacToe/TicTacToe.iml" filepath="$PROJECT_DIR$/PracticaEnClase/Estudiante/Curso/Palabras/TicTacToe/TicTacToe.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/TrabajoClase-03-09/TrabajoClase-03-09.iml" filepath="$PROJECT_DIR$/poo/TrabajoClase-03-09/TrabajoClase-03-09.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/arreglos/arreglos.iml" filepath="$PROJECT_DIR$/poo/arreglos/arreglos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/ejemplo1/ejemplo1.iml" filepath="$PROJECT_DIR$/poo/ejemplo1/ejemplo1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/ejercicio1/ejercicio1.iml" filepath="$PROJECT_DIR$/poo/ejercicio1/ejercicio1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/encapsulamiento/encapsulamiento.iml" filepath="$PROJECT_DIR$/poo/encapsulamiento/encapsulamiento.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/estudiante/estudiante.iml" filepath="$PROJECT_DIR$/poo/estudiante/estudiante.iml" />
+      <module fileurl="file://$PROJECT_DIR$/poo/untitled/untitled.iml" filepath="$PROJECT_DIR$/poo/untitled/untitled.iml" />
+    </modules>
+  </component>
+</project>
